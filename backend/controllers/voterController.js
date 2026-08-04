@@ -45,7 +45,7 @@ const registerVoter = async (req, res) => {
 
 
         if (email) {
-            await createAndSendOTP(email);
+            await createAndSendOTP(email,phone);
         }
 
 

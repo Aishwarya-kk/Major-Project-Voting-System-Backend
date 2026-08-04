@@ -9,5 +9,16 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs"
+  "type": "commonjs",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Aishwarya-kk/Major-Project-Backend.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Aishwarya-kk/Major-Project-Backend/issues"
+  },
+  "homepage": "https://github.com/Aishwarya-kk/Major-Project-Backend#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
 }
